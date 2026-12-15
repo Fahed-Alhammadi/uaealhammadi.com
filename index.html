@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fahed Alhammadi – Open-source software you run yourself</title>
+<meta name="description" content="Free, open-source projects by Fahed Alhammadi: Cloudy, your own cloud; PassAuth, a self-hosted password manager; RemoteSSH, an SFTP and FTP client; SubGen, an offline subtitle generator; PDFoundry, a private PDF editor; BoxShip, a Docker manager; and Wabby, a web server and reverse proxy.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Fahed Alhammadi – Open-source software you run yourself">
+<meta property="og:description" content="Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby: free, open-source apps that keep your files, passwords, servers, containers, websites, media and documents in your own hands.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.uaealhammadi.com/">
+<meta property="og:image" content="https://www.uaealhammadi.com/img/projects/passauth-desktop.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.uaealhammadi.com/">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=10">
+<script>
+/* Before first paint: apply a saved theme so the page never flashes the wrong one. */
+(function (d) { d.classList.add('js'); try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.dataset.theme = t; } catch (e) {} })(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Fahed Alhammadi, back to top">
+    <span class="mark" aria-hidden="true">FA</span>
+    <span>Fahed Alhammadi</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#principles">Principles</a>
+    <button type="button" class="theme-btn" aria-label="Switch to dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+    </button>
+    <a class="gh-btn" href="https://github.com/Fahed-Alhammadi">
+      <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>GitHub</span>
+    </a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- Hero -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow">Open source · Self-hosted · Free</p>
+    <h1>Software you run <span class="h-quiet">yourself</span></h1>
+    <p class="lead">Seven projects that keep your files, passwords, servers, containers, websites, media and documents in your own hands. No account with me, no ads, no tracking. Just good tools, with the source on GitHub.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">Explore the projects</a>
+      <a class="btn btn-ghost" href="https://github.com/Fahed-Alhammadi">Follow on GitHub</a>
+    </div>
+  </div>
+
+  <aside class="status" aria-labelledby="status-h">
+    <div class="status-head">
+      <h2 id="status-h">Project status</h2>
+      <span class="live"><span class="led" aria-hidden="true"></span><span id="live-label">From GitHub</span></span>
+    </div>
+    <ul class="status-list">
+      <li style="--accent:#4DA3FF">
+        <a href="https://fahed-alhammadi.github.io/Cloudy/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/cloudy-logo.svg" alt="" width="36" height="36">
+          <span class="s-name">Cloudy<small>Your own cloud</small></span>
+          <span class="s-ver" data-ver="Cloudy">desktop-2.0.1</span>
+          <span class="s-time" data-time="Cloudy" data-iso="2026-12-10T13:58:24Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#22D3EE">
+        <a href="https://fahed-alhammadi.github.io/PassAuth/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/passauth-logo.svg" alt="" width="36" height="36">
+          <span class="s-name">PassAuth<small>Password manager</small></span>
+          <span class="s-ver" data-ver="PassAuth">v0.17.3</span>
+          <span class="s-time" data-time="PassAuth" data-iso="2026-12-12T12:15:32Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#34D399">
+        <a href="https://fahed-alhammadi.github.io/RemoteSSH/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/remotessh-icon.png" alt="" width="36" height="36">
+          <span class="s-name">RemoteSSH<small>File transfer client</small></span>
+          <span class="s-ver" data-ver="RemoteSSH">v1.3.2</span>
+          <span class="s-time" data-time="RemoteSSH" data-iso="2026-12-12T09:12:08Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#FBBF24">
+        <a href="https://fahed-alhammadi.github.io/SubGen/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/subgen-logo.svg" alt="" width="36" height="36">
+          <span class="s-name">SubGen<small>Subtitle generator</small></span>
+          <span class="s-ver" data-ver="SubGen">v0.9.6</span>
+          <span class="s-time" data-time="SubGen" data-iso="2026-12-12T15:56:10Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#FB923C">
+        <a href="https://fahed-alhammadi.github.io/PDFoundry/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/pdfoundry-icon.png" alt="" width="36" height="36">
+          <span class="s-name">PDFoundry<small>PDF editor</small></span>
+          <span class="s-ver" data-ver="PDFoundry">desktop-1.6.0</span>
+          <span class="s-time" data-time="PDFoundry" data-iso="2026-12-12T17:59:29Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#7C9CFF">
+        <a href="https://fahed-alhammadi.github.io/BoxShip/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/boxship-mark.png" alt="" width="36" height="36">
+          <span class="s-name">BoxShip<small>Docker management</small></span>
+          <span class="s-ver" data-ver="BoxShip">v1.16.0</span>
+          <span class="s-time" data-time="BoxShip" data-iso="2026-12-11T20:08:49Z"></span>
+        </a>
+      </li>
+      <li style="--accent:#2563EB">
+        <a href="https://fahed-alhammadi.github.io/Wabby/">
+          <span class="led" aria-hidden="true"></span>
+          <img src="img/projects/wabby-logo.svg" alt="" width="36" height="36">
+          <span class="s-name">Wabby<small>Web server &amp; reverse proxy</small></span>
+          <span class="s-ver" data-ver="Wabby">v0.3.0</span>
+          <span class="s-time" data-time="Wabby" data-iso="2026-12-13T16:21:56Z"></span>
+        </a>
+      </li>
+    </ul>
+    <p class="status-foot"><span class="led" aria-hidden="true"></span>Green means updated in the last two weeks</p>
+  </aside>
+</section>
+
+<!-- Numbers -->
+<section class="stats" aria-label="At a glance">
+  <div><strong>7</strong><span>open-source projects</span></div>
+  <div><strong>8</strong><span>platforms, from Docker to iPad</span></div>
+  <div><strong>MIT</strong><span>license on every project</span></div>
+  <div><strong>0</strong><span>ads, trackers or sign-ups</span></div>
+</section>
+
+<!-- Projects dashboard -->
+<section class="projects" id="projects" aria-labelledby="projects-h">
+  <div class="section-head">
+    <div>
+      <p class="kicker">The projects</p>
+      <h2 id="projects-h">Pick one and take a look</h2>
+    </div>
+    <div class="seg-scroll">
+      <div class="filters" role="group" aria-label="Filter projects by platform">
+        <span class="seg-thumb" aria-hidden="true"></span>
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All <span class="count">7</span></button>
+        <button type="button" class="chip" data-filter="server" aria-pressed="false">Self-hosted</button>
+        <button type="button" class="chip" data-filter="desktop" aria-pressed="false">Desktop</button>
+        <button type="button" class="chip" data-filter="mobile" aria-pressed="false">Mobile</button>
+        <button type="button" class="chip" data-filter="browser" aria-pressed="false">Browser</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+
+    <!-- Cloudy -->
+    <article class="card" style="--accent:#4DA3FF; --accent-2:#0A55C4" data-tags="server desktop mobile">
+      <div class="card-top">
+        <img class="logo" src="img/projects/cloudy-logo.svg" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/Cloudy/">Cloudy</a></h3>
+          <p class="tagline">Your own cloud</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Files, photo backup, sharing, calendars and contacts on a server you run. One Docker container, with apps for your phone and your computer, and Cloudy Drive for files on demand in the Mac Finder.</p>
+      <ul class="feats">
+        <li>Share links with a password and an expiry date</li>
+        <li>Two-way desktop sync on Mac, Windows and Linux</li>
+        <li>CalDAV and CardDAV built in</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>Docker</li><li>Android</li><li>iPhone</li><li>macOS</li><li>Windows</li><li>Linux</li>
+      </ul>
+      <div class="shot shot-phones" aria-hidden="true">
+        <img src="img/projects/cloudy-files.png" alt="" loading="lazy" width="1080" height="2400">
+        <img src="img/projects/cloudy-calendar.png" alt="" loading="lazy" width="1080" height="2400">
+      </div>
+      <div class="card-foot">
+        <span class="meta">TypeScript · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/Cloudy">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- PassAuth -->
+    <article class="card" style="--accent:#22D3EE; --accent-2:#0866ED" data-tags="server desktop mobile browser">
+      <div class="card-top">
+        <img class="logo logo-shield" src="img/projects/passauth-logo.svg" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/PassAuth/">PassAuth</a></h3>
+          <p class="tagline">Zero-knowledge password manager</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Logins, verification codes and passkeys, encrypted on your devices and synced through your own server. The server keeps your vault but can't read it, not even your master password.</p>
+      <ul class="feats">
+        <li>Fills logins in Chrome, Safari and your apps</li>
+        <li>Passkeys and 2FA codes next to your passwords</li>
+        <li>Shared vaults for your family or team</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>Docker</li><li>Chrome</li><li>macOS</li><li>Windows</li><li>Linux</li><li>Android</li><li>iPhone</li>
+      </ul>
+      <div class="shot shot-window" aria-hidden="true">
+        <img src="img/projects/passauth-desktop.png" alt="" loading="lazy" width="1100" height="760">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Swift · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/PassAuth">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- RemoteSSH -->
+    <article class="card" style="--accent:#34D399; --accent-2:#0F766E" data-tags="desktop">
+      <div class="card-top">
+        <img class="logo" src="img/projects/remotessh-icon.png" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/RemoteSSH/">RemoteSSH</a></h3>
+          <p class="tagline">SFTP, FTP and FTPS client</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Your computer and your servers, side by side. Two panes, a transfer queue that retries and resumes, folder comparison and an SSH terminal, with nothing to sign up for.</p>
+      <ul class="feats">
+        <li>Shows which files changed on either side</li>
+        <li>Edit remote files in your own editor</li>
+        <li>Checks a server's key before sending your password</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>macOS</li><li>Windows</li><li>Linux</li>
+      </ul>
+      <div class="shot shot-window" aria-hidden="true">
+        <img src="img/projects/remotessh-app.webp" alt="" loading="lazy" width="2560" height="1600">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Swift · Electron · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/RemoteSSH">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- SubGen -->
+    <article class="card" style="--accent:#FBBF24; --accent-2:#2563EB" data-tags="server">
+      <div class="card-top">
+        <img class="logo" src="img/projects/subgen-logo.svg" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/SubGen/">SubGen</a></h3>
+          <p class="tagline">Offline subtitle generator</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Subtitles for your whole media library, made on your own server. SubGen transcribes speech with Whisper, translates it with local models, and writes SRT, ASS or WebVTT files beside each video.</p>
+      <ul class="feats">
+        <li>faster-whisper on CPU or an NVIDIA GPU</li>
+        <li>Translate with NLLB-200, OPUS-MT or your own Ollama</li>
+        <li>Your media never leaves your hardware</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>Docker</li><li>NVIDIA GPU</li><li>Web app</li>
+      </ul>
+      <div class="shot shot-window" aria-hidden="true">
+        <img src="img/projects/subgen-dashboard.png" alt="" loading="lazy" width="1440" height="900">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Python · JavaScript · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/SubGen">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- PDFoundry -->
+    <article class="card" style="--accent:#FB923C; --accent-2:#C2410C" data-tags="mobile desktop">
+      <div class="card-top">
+        <img class="logo" src="img/projects/pdfoundry-icon.png" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/PDFoundry/">PDFoundry</a></h3>
+          <p class="tagline">Private PDF editor</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Read, merge, edit, fill in and sign PDFs on your phone, tablet or computer. Everything happens on your device, with no account, no upload and no tracking.</p>
+      <ul class="feats">
+        <li>Fill in forms and sign with your saved signature</li>
+        <li>Merge, split, reorder, compress and password-protect</li>
+        <li>Offline text recognition in English and Arabic</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>iPhone</li><li>iPad</li><li>Android</li><li>macOS</li><li>Windows</li><li>Linux</li>
+      </ul>
+      <div class="shot shot-phones" aria-hidden="true">
+        <img src="img/projects/pdfoundry-fill-sign.png" alt="" loading="lazy" width="644" height="1400">
+        <img src="img/projects/pdfoundry-android-library.png" alt="" loading="lazy" width="1080" height="2400">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Swift · Kotlin · Electron · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/PDFoundry">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- BoxShip -->
+    <article class="card" style="--accent:#7C9CFF; --accent-2:#1E3A8A" data-tags="server">
+      <div class="card-top">
+        <img class="logo" src="img/projects/boxship-mark.png" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/BoxShip/">BoxShip</a></h3>
+          <p class="tagline">Docker management</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Every Docker host you run, from one browser tab. Containers, images, networks, volumes and Compose stacks, with live logs, a console and metrics. Other servers connect through a small agent, so they need no open ports.</p>
+      <ul class="feats">
+        <li>One-click image updates that roll back if they fail</li>
+        <li>Write and deploy Compose stacks in the browser</li>
+        <li>Users and teams with passkeys and two-factor sign-in</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>Docker</li><li>Linux</li><li>ARM64</li><li>Web app</li>
+      </ul>
+      <div class="shot shot-window" aria-hidden="true">
+        <img src="img/projects/boxship-containers.webp" alt="" loading="lazy" width="1440" height="900">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Go · TypeScript · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/BoxShip">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+    <!-- Wabby -->
+    <article class="card" style="--accent:#2563EB; --accent-2:#0F1B33" data-tags="server">
+      <div class="card-top">
+        <img class="logo" src="img/projects/wabby-logo.svg" alt="" width="56" height="56">
+        <div class="title">
+          <h3><a class="card-link" href="https://fahed-alhammadi.github.io/Wabby/">Wabby</a></h3>
+          <p class="tagline">Web server &amp; reverse proxy</p>
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </div>
+      <p class="summary">Put your websites and apps online from your own server. One Docker container with its own engine, set up entirely in the browser: automatic HTTPS, a web application firewall, and changes you review before you publish.</p>
+      <ul class="feats">
+        <li>Let's Encrypt certificates, renewed on their own</li>
+        <li>Firewall, rate limits, bot and country rules per site</li>
+        <li>Every published change can be rolled back</li>
+      </ul>
+      <ul class="plats" aria-label="Platforms">
+        <li>Docker</li><li>Linux</li><li>ARM64</li><li>Web app</li>
+      </ul>
+      <div class="shot shot-window" aria-hidden="true">
+        <img src="img/projects/wabby-dashboard.webp" alt="" loading="lazy" width="1440" height="900">
+      </div>
+      <div class="card-foot">
+        <span class="meta">Go · TypeScript · MIT</span>
+        <a class="src" href="https://github.com/Fahed-Alhammadi/Wabby">Source code</a>
+        <span class="visit" aria-hidden="true">Visit website</span>
+      </div>
+    </article>
+
+  </div>
+  <p class="empty" hidden>No project matches that filter yet.</p>
+</section>
+
+<!-- Principles -->
+<section class="principles" id="principles" aria-labelledby="principles-h">
+  <div class="section-head">
+    <div>
+      <p class="kicker">Principles</p>
+      <h2 id="principles-h">What every project here has in common</h2>
+    </div>
+  </div>
+  <ul class="pr-grid">
+    <li>
+      <span class="pr-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg></span>
+      <h3>Free and open source</h3>
+      <p>Every project is MIT licensed. Read the code, build it yourself, or open an issue on GitHub.</p>
+    </li>
+    <li>
+      <span class="pr-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+      <h3>Your data, your hardware</h3>
+      <p>The apps talk to your server and nothing else. Nothing you store ever passes through mine.</p>
+    </li>
+    <li>
+      <span class="pr-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+      <h3>No ads, no tracking</h3>
+      <p>No analytics, no in-app purchases, no account to create. The apps do their job and stay quiet.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- Closing call -->
+<section class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Like what you see?</h2>
+  <p>Star a repository, try a project on your own server, or tell me what to build next.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://github.com/Fahed-Alhammadi">See everything on GitHub</a>
+    <a class="btn btn-ghost" href="mailto:alhammadi.team@gmail.com">Get in touch</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <p>© 2026 Fahed Alhammadi</p>
+    <nav aria-label="Footer">
+      <a href="https://fahed-alhammadi.github.io/Cloudy/">Cloudy</a>
+      <a href="https://fahed-alhammadi.github.io/PassAuth/">PassAuth</a>
+      <a href="https://fahed-alhammadi.github.io/RemoteSSH/">RemoteSSH</a>
+      <a href="https://fahed-alhammadi.github.io/SubGen/">SubGen</a>
+      <a href="https://fahed-alhammadi.github.io/PDFoundry/">PDFoundry</a>
+      <a href="https://fahed-alhammadi.github.io/BoxShip/">BoxShip</a>
+      <a href="https://fahed-alhammadi.github.io/Wabby/">Wabby</a>
+      <a href="https://github.com/Fahed-Alhammadi">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=8" defer></script>
+</body>
+</html>
