@@ -45,9 +45,15 @@
   const getJSON = (url) => fetch(url, { headers: { Accept: 'application/vnd.github+json' } })
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
 
+  // Cached data came from GitHub within the hour, so it is live too.
+  const markLive = () => {
+    const label = document.getElementById('live-label');
+    if (label) label.textContent = 'Live from GitHub';
+  };
+
   const refresh = async () => {
     const cached = store.get();
-    if (cached) { apply(cached); return; }
+    if (cached) { apply(cached); markLive(); return; }
     try {
       const repos = await getJSON(`https://api.github.com/users/${USER}/repos?per_page=100&type=owner`);
       const releases = await Promise.all(REPOS.map((r) =>
@@ -59,8 +65,7 @@
       });
       store.set(data);
       apply(data);
-      const label = document.getElementById('live-label');
-      if (label) label.textContent = 'Live from GitHub';
+      markLive();
     } catch { /* keep the built-in values */ }
   };
 
