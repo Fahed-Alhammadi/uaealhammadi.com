@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Website/img/favicon.svg" alt="Fahed Alhammadi logo" width="88" height="88">
+<img src="Website/img/profile-180.png" alt="Fahed Alhammadi profile picture" width="88" height="88">
 
 <h1>uaealhammadi.com</h1>
 
