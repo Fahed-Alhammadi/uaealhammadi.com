@@ -138,8 +138,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .brand { display: inline-flex; align-items: center; gap: .625rem; font: 600 1rem/1 var(--display); letter-spacing: -0.01em; text-decoration: none; }
 .mark {
-  display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: .4375rem;
-  font: 600 .6875rem/1 var(--body); letter-spacing: .02em; color: var(--bg); background: var(--text);
+  display: block; flex: none; width: 2rem; height: 2rem; border-radius: 50%;
+  object-fit: cover; box-shadow: 0 0 0 1px var(--line-2);
 }
 .top nav { display: flex; gap: clamp(1rem, 2.5vw, 1.75rem); align-items: center; font-size: .875rem; letter-spacing: -0.005em; }
 .top nav > a:not(.gh-btn) { text-decoration: none; color: var(--text-2); transition: color var(--hover) ease; }
