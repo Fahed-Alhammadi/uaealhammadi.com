@@ -68,7 +68,9 @@ Plain HTML, CSS and JavaScript. No framework, no build step and no dependencies.
     ├── index.html   # The whole page
     ├── style.css    # Styles, light and dark themes
     ├── app.js       # Optional extras: live GitHub status, relative times, filters, theme switch
-    └── img/         # Logo, project logos and screenshots
+    ├── robots.txt   # Lets search engines crawl the site
+    ├── sitemap.xml  # The one page, for search engines
+    └── img/         # Profile photo, project logos, screenshots and the link preview (og.png)
 ```
 
 ## Run it locally
