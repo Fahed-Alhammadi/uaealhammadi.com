@@ -19,7 +19,7 @@ One home for free, open-source software you run yourself.
   <a href="https://github.com/Fahed-Alhammadi">GitHub</a>
 </p>
 
-<img src="Website/img/site.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby on the right" width="860">
+<img src="Website/img/site-2026-12-16.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby on the right" width="860">
 
 </div>
 
