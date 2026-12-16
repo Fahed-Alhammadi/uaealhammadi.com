@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/favicon.svg" alt="Fahed Alhammadi logo" width="88" height="88">
+<img src="Website/img/favicon.svg" alt="Fahed Alhammadi logo" width="88" height="88">
 
 <h1>uaealhammadi.com</h1>
 
@@ -19,7 +19,7 @@ One home for free, open-source software you run yourself.
   <a href="https://github.com/Fahed-Alhammadi">GitHub</a>
 </p>
 
-<img src="img/site.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby on the right" width="860">
+<img src="Website/img/site.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby on the right" width="860">
 
 </div>
 
@@ -63,18 +63,20 @@ Plain HTML, CSS and JavaScript. No framework, no build step and no dependencies.
 
 ```
 .
-├── index.html   # The whole page
-├── style.css    # Styles, light and dark themes
-├── app.js       # Optional extras: live GitHub status, relative times, filters, theme switch
-└── img/         # Logo, project logos and screenshots
+├── README.md
+└── Website/         # Everything the site serves
+    ├── index.html   # The whole page
+    ├── style.css    # Styles, light and dark themes
+    ├── app.js       # Optional extras: live GitHub status, relative times, filters, theme switch
+    └── img/         # Logo, project logos and screenshots
 ```
 
 ## Run it locally
 
-Open `index.html` in a browser, or serve the folder:
+Open `Website/index.html` in a browser, or serve the `Website` folder:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 --directory Website
 ```
 
 Then visit `http://localhost:8000`.
