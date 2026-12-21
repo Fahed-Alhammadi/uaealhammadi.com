@@ -2,8 +2,8 @@
 (() => {
   'use strict';
   const USER = 'Fahed-Alhammadi';
-  const REPOS = ['Cloudy', 'PassAuth', 'RemoteSSH', 'SubGen', 'PDFoundry', 'BoxShip', 'Wabby'];
-  const CACHE_KEY = 'gh-status-v4';
+  const REPOS = ['Cloudy', 'PassAuth', 'RemoteSSH', 'SubGen', 'PDFoundry', 'BoxShip', 'Wabby', 'Remvanta'];
+  const CACHE_KEY = 'gh-status-v5';
   const CACHE_MS = 60 * 60 * 1000; // GitHub allows 60 anonymous requests an hour per visitor.
   const RECENT_MS = 14 * 24 * 60 * 60 * 1000;
 

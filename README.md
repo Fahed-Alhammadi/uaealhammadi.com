@@ -19,7 +19,7 @@ One home for free, open-source software you run yourself.
   <a href="https://github.com/Fahed-Alhammadi">GitHub</a>
 </p>
 
-<img src="Website/img/site-2026-12-16.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip and Wabby on the right" width="860">
+<img src="Website/img/site-2026-12-21.png" alt="The uaealhammadi.com home page in dark mode: the headline 'Software you run yourself' on the left and a live project status panel listing Cloudy, PassAuth, RemoteSSH, SubGen, PDFoundry, BoxShip, Wabby and Remvanta on the right" width="860">
 
 </div>
 
@@ -43,6 +43,7 @@ from this repository. Every file here is part of the live site.
 | **PDFoundry** | Private PDF reader and editor on every platform | [Website](https://fahed-alhammadi.github.io/PDFoundry/) · [Source](https://github.com/Fahed-Alhammadi/PDFoundry) |
 | **BoxShip** | Web app for managing Docker containers and hosts | [Website](https://fahed-alhammadi.github.io/BoxShip/) · [Source](https://github.com/Fahed-Alhammadi/BoxShip) |
 | **Wabby** | Web server, reverse proxy and security gateway | [Website](https://fahed-alhammadi.github.io/Wabby/) · [Source](https://github.com/Fahed-Alhammadi/Wabby) |
+| **Remvanta** | Self-hosted remote desktop (early preview) | [Website](https://fahed-alhammadi.github.io/Remvanta/) · [Source](https://github.com/Fahed-Alhammadi/Remvanta) |
 
 ## Features
 
